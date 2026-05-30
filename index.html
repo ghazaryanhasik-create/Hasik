@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Titernik Accessories - Premium Catalog</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&display=swap" rel="stylesheet">
+<style>
+:root {
+--brand-color: #8e737d; /* Ձեր ուղարկած նկարի տեքստի գույնը */
+--gold: #bfa37a;
+--white: #ffffff;
+--card-bg: #ffffff;
+--text-color: #1a1a1a;
+--border-color: #eeeeee;
+--header-bg: rgba(255, 255, 255, 0.98);
+--btn-bg: #1a1a1a;
+--btn-text: #ffffff;
+--body-bg: #f9f9f9
+}
+
+[data-theme="dark"] {
+--body-bg: #1a1a1a;    
+--white: #121212;
+--card-bg: #1e1e1e;
+--text-color: #e0e0e0;
+--border-color: #333333;
+--header-bg: rgba(18, 18, 18, 0.98);
+--btn-bg: #ffffff; 
+--btn-text: #000000;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; transition: background 0.3s, color 0.3s; }
+body { background: var(--body-bg); color: var(--text-color); scroll-behavior: smooth; }
+
+header {
+padding: 30px 20px;
+text-align: center;
+border-bottom: 1px solid var(--border-color);
+position: sticky;
+top: 0;
+background: var(--header-bg);
+z-index: 1000;
+backdrop-filter: blur(10px);
+}
+
+/* Լոգոյի գլխավոր բլոկը */
+.logo-container {
+display: flex !important;
+align-items: center !important;
+justify-content: center;
+gap: 20px;
+margin-bottom: 25px;
+}
+
+.title-logo-img{
+    height: 45px;
+    width: auto;
+    display: block;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.title-logo-img:hover { transform: scale(1.08); }
+.main-brand-group {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 15px;
+    cursor: pointer;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Hover-ը հիմա աշխատում է երկուսի վրա միաժամանակ */
+.main-brand-group:hover {
+    transform: scale(1.08);
+}
+
+.brand-butterfly-img {
+    height: 45px !important; /* Բարձրությունը հավասարեցված է տեքստին */
+    width: auto !important;
+    display: block;
+    transform: translateY(2px); /* Մի փոքր իջեցնում ենք կատարյալ կենտրոնի համար */
+    -webkit-print-color-adjust: exact;
+}
+
+/* Ինստագրամի կլորացված լոգոն */
+.instagram-brand-img {
+width: 50px;
+height: 50px;
+border-radius: 50%;
+object-fit: cover;
+display: block;
+border: 1.5px solid var(--brand-color);
+padding: 2px;
+transition: 0.3s;
+transform: translateY(3px) !important;
+-webkit-print-color-adjust: exact;
+}
+
+.instagram-brand-img:hover {
+transform: scale(1.1) rotate(5deg) !important;
+}
+@media (max-width: 600px) {
+    /* 1. Սեղմում ենք Header-ը */
+    header {
+        padding: 8px 5px !important;
+        position: sticky !important;
+        top: 0 !important;
+        z-index: 1000 !important;
+    }
+
+    .logo-container {
+        margin-bottom: 5px !important;
+        gap: 5px !important;
+    }
+
+    /* 2. ՍԱՐՔՈՒՄ ԵՆՔ ՍԱՀՈՂ ԳԻԾԸ */
+    .nav-controls {
+        display: flex !important;
+        flex-wrap: nowrap !important; /* Արգելում ենք իրար տակ ընկնելը */
+        overflow-x: auto !important;  /* Միացնում ենք կողք սահելը */
+        justify-content: flex-start !important;
+        gap: 8px !important;
+        padding: 5px 10px !important;
+        width: 100% !important;
+        /* Թաքցնում ենք scroll-ի գիծը բրաուզերների համար */
+        scrollbar-width: auto; 
+        -ms-overflow-style: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    .nav-controls::-webkit-scrollbar {
+    height: 2px;                   /* Բարձրությունը */
+    background: var(--border-color);
+    border-radius: 10px;
+}
+.nav-controls::-webkit-scrollbar-thumb {
+    background: var(--brand-color);
+    border-radius: 10px;
+}
+.nav-controls::-webkit-scrollbar-thumb:hover {
+    background: var(--gold);
+}
+    /* 3. Կոճակների տեսքը */
+    .filter-btn {
+        flex: 0 0 auto !important; /* Թույլ չի տալիս կոճակին փոքրանալ */
+        white-space: nowrap !important; /* Տեքստը պահում է մեկ տողով */
+        padding: 6px 12px !important;
+        font-size: 10px !important;
+    }
+
+    .search-bar {
+      flex: 0 0 auto !important;
+        width: 120px !important;
+    }
+
+    .wishlist-count-btn, .theme-toggle {
+        flex: 0 0 auto !important;
+    }
+    
+}
+   
+.nav-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 1000px; margin: 0 auto; }
+.search-bar { padding: 10px 15px; border: 1px solid var(--border-color); background: var(--card-bg); color: var(--text-color); border-radius: 25px; width: 180px; outline: none; }
+.filter-btn { 
+    padding: 10px 20px; 
+    border: 1px solid var(--border-color); 
+    background: var(--card-bg); 
+    color: var(--text-color); 
+    border-radius: 25px; 
+    cursor: pointer; 
+    font-size: 11px; 
+    text-transform: uppercase; 
+    font-weight: bold; 
+    transition: all 0.3s ease;
+}
+    .filter-btn:hover {
+    border-color: var(--brand-color);
+    color: var(--brand-color);
+    transform: translateY(-2px);
+    }
+    
+    .filter-btn.active { 
+    border-color: var(--brand-color);
+    color: var(--brand-color);
+    transform: translateY(-2px);
+}
+    .close-overlay {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 45px;
+    font-weight: 150;
+    cursor: pointer;
+    z-index: 1001; /* Որ լինի նկարից էլ վերև */
+    transition: 0.3s ease;
+    line-height: 0.8;
+}
+
+.close-overlay:hover {
+    color: #ffffff;
+    transform: scale(1.2);
+}
+
+/* Հեռախոսների համար մի քիչ ավելի ներքև դնենք, որ մատով հարմար լինի */
+@media only screen and (max-width: 700px){
+    .close-overlay {
+        top: 15px;
+        right: 25px;
+        font-size: 45px;
+    }
+}
+
+    .theme-toggle {
+    /* Պատճենում ենք wishlist-ի հիմնական ոճերը */
+    background: var(--card-bg);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    
+    /* Փոխարենը տանք կոնկրետ չափսեր, օգտագործում ենք նույն padding-ը */
+    padding: 10px; 
+    /* Որպեսզի լինի կլոր, width-ն ու height-ը պետք է հավասար լինեն padding-ի հետ */
+    width: 45px; 
+    height: 45px;
+    
+    border-radius: 50%; /* Կլորացնում ենք */
+    
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    /* Հեռացնում ենք այն քառակուսի պիքսելը */
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+    
+    transition: all 0.3s ease;
+} 
+@media (hover: hover) {
+.theme-toggle:hover {
+    background: var(--brand-color);
+    border-color: var(--brand-color);
+    transform: rotate(30deg) scale(1.1);
+    box-shadow: 0 0 15px rgba(191, 163, 122, 0.4);
+}
+
+
+
+[data-theme="dark"] .theme-toggle:hover {
+    background: #ffffff;
+    color: #1a1a1a;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+} }
+    .theme-toggle:active {
+    background: var(--brand-color);
+    transform: scale(0.95);
+    transition: 0.1s;
+}
+    #backToTop {
+    display: none; /* Սկզբից թաքցված է */
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 99;
+    font-size: 20px;
+    border: none;
+    outline: none;
+    background-color: #333; /* Կարող ես դնել քո կայքի հիմնական գույնը */
+    color: white;
+    cursor: pointer;
+    padding: 10px 15px;
+    border-radius: 50%; /* Կլոր սարքելու համար */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    background-color: #555;
+    transform: scale(1.1);
+}
+
+/* Dark mode-ի համար (եթե ունես) */
+[data-theme="dark"] #backToTop {
+    background-color: #fff;
+    color: #000;
+}
+    
+/* --- Wishlist Count Button --- */
+.wishlist-count-btn { 
+    background: var(--card-bg) !important; 
+    color: var(--text-color) !important; 
+    border: 1px solid var(--border-color)!important; 
+    border-radius: 25px !important; 
+    padding: 6px 8px !important; 
+    cursor: pointer !important; 
+    font-weight: bold !important;
+    display: inline-flex !important; 
+    align-items: center !important;
+    gap: 0px !important;
+    transition: all 0.3s ease !important;
+    text-decoration: none !important;
+    width: fit-content !important;
+    min-width: unset !important;
+    justify-content: center !important;
+}
+
+/* Սրտիկի էմոջիի պաշտպանություն */
+.wishlist-count-btn span.heart { 
+    font-size: 18px !important;
+    color: initial !important; 
+    display: inline-block !important;
+    vertical-align: middle !important;
+    margin: 0 !important;
+    -webkit-text-fill-color: initial !important; /* iPhone-ի համար */
+    transition: transform 0.3s ease !important;
+    vertical-align: middle !important;
+}
+
+.remove-btn {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 14px;
+    z-index: 15;
+    line-height: 1 !important;
+    padding-bottom: 2px !important;
+}
+.share-icon {
+    position: absolute;
+    top: 20px;
+    left: 20px; /* Wish-icon-ի կողքին */
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    
+}
+
+.share-icon:hover {
+    background: #fff;
+    transform: scale(1.1);
+}
+/* 1. Սկզբնական վիճակ (Չսեղմված սրտիկ) */
+.wish-icon {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(245,245,245,0.98); /* ավելի սպիտակ */
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 18px;
+    border: 1px solid rgba(0,0,0,0.06); /* թեթև border */
+    color: #ccc;
+    z-index: 10;
+    transition: transform 0.2s ease, filter 0.2s ease !important;
+    filter: grayscale(1) opacity(0.65) !important;
+}
+.wish-icon:hover {
+    background: #fff;
+    transform: scale(1.1);
+}
+/* 2. Միայն համակարգչի համար (Hover) */
+@media (hover: hover) {
+    .wish-icon:hover {
+        transform: scale(1.1);
+        filter: grayscale(0.2) opacity(0.8) !important; /* Մի քիչ վառվում է մոտեցնելիս */
+    }
+}
+/* 3. ԱԿՏԻՎ ՎԻՃԱԿ (Երբ սեղմված է՝ թե՛ կոմպով, թե՛ հեռախոսով) */
+.wish-icon.active {
+    filter: grayscale(0) opacity(1) !important;
+    transform: scale(1.2) !important;
+    color: #ff4757 !important;
+    -webkit-text-fill-color: #ff4757 !important;
+}
+/* 4. ՀԱՏՈՒԿ ՀԵՌԱԽՈՍՆԵՐԻ ՀԱՄԱՐ (Mobile Touch Fix) */
+@media (max-width: 768px) {
+    /* Երբ հեռախոսով սրտիկը ակտիվ ՉԷ, ստիպում ենք մնալ մոխրագույն */
+    .wish-icon:not(.active) {
+        filter: grayscale(1) opacity(0.5) !important;
+    }
+}
+/* --- Back Button --- */
+.back-btn {
+    padding: 15px 30px !important;
+    background: var(--brand-color) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 30px !important;
+    cursor: pointer !important;
+    font-weight: bold !important;
+    font-size: 14px !important;
+    margin-bottom: 30px !important;
+    display: inline-block !important;
+    transition: all 0.3s ease !important;
+    text-decoration: none !important;
+}
+
+/* --- Համակարգիչների համար (Hover) --- */
+@media (hover: hover) {
+    .wishlist-count-btn:hover {
+        border-color: var(--brand-color) !important;
+        transform: translateY(-2px) !important;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+    }
+
+    .back-btn:hover { 
+        transform: scale(1.05) !important; 
+        background: #7a626b !important; 
+    }
+}
+
+/* --- Հեռախոսների և սեղմման համար (Active) --- */
+.back-btn:active, 
+.wishlist-count-btn:active {
+    transform: scale(0.95) !important;
+    opacity: 0.8 !important;
+}
+    .wishlist-count-btn.active {
+    background: var(--card-bg) !important;
+    color: var(--text-color) !important;
+    border-color: var(--brand-color) !important;
+}
+
+/* iPhone-ի էմոջիի գույնի վերջնական ֆիքս */
+@media (max-width: 768px) {
+    .wishlist-count-btn span.heart {
+        color: initial !important;
+        -webkit-text-fill-color: initial !important;
+    }
+    .wishlist-count-btn {
+        /* ՍԱ ԿՎԵՐԱՑՆԻ ՁԱԽ ԿՈՂՄԻ ՕԴԸ */
+        padding: 5px 8px !important; 
+        width: fit-content !important;
+      min-width: unset !important;
+        gap: 4px !important;
+    }
+    .wishlist-count-btn .count {
+        font-size: 14px !important;
+    }
+}
+    
+.container { padding: 40px 5%; max-width: 1400px; margin: 0 auto; min-height: 80vh; }
+/* Հեռացրել ենք border-bottom-ը կատեգորիաների վերնագրերից */
+.category-title { margin: 40px 0 20px; border-bottom: none; display: inline-block; padding-bottom: 5px; text-transform: uppercase; letter-spacing: 2px; font-size: 20px; color: var(--brand-color); }
+
+.grid { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)) !important; gap: 25px; margin-bottom: 50px; }
+.card { background: var(--card-bg); border: 1px solid var(--border-color); padding: 12px; transition: 0.4s ease; border-radius: 12px; position: relative; overflow: hidden; }
+.card:hover { transform: translateY(-8px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+
+.img-container { width: 100%; height: 300px; overflow: hidden; border-radius: 10px; background: #fdfdfd; cursor: zoom-in; position: relative; }
+.img-container img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; opacity: 0; }
+.img-container img.loaded { opacity: 1; }
+
+
+.price { font-size: 19px; color: var(--brand-color); font-weight: bold; margin: 12px 0 5px; }
+.id-tag { font-size: 10px; color: #888; text-transform: uppercase; margin-bottom: 15px; display: block; }
+
+.order-btn {
+display: block;
+width: 100%;
+padding: 12px;
+background: var(--btn-bg);
+color: var(--btn-text) !important;
+text-align: center;
+text-decoration: none;
+font-size: 12px;
+font-weight: bold;
+text-transform: uppercase;
+border-radius: 6px;
+}
+.order-btn:hover { background: var(--brand-color); color: white !important; }
+
+.overlay { position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.9); display:none; justify-content:center; align-items:center; z-index:2000; }
+.overlay img { max-width: 90%; max-height: 90%; border-radius: 10px; }
+
+#recent-viewed-section { margin-top: 60px; padding: 20px 5%; border-top: 1px solid var(--border-color); }
+#recentGrid { display: flex; gap: 15px; overflow-x: auto; padding: 10px; -webkit-overflow-scrolling: touch; scroll-snap-type: x mandatory; }
+#recentGrid .card { min-width: 220px; max-width: 220px; scroll-snap-align: start; }
+
+@media (max-width: 600px) {
+    .title-logo-img{
+        height: 40px !important;
+    }
+    .main-brand-group {
+        gap: 8px !important;
+    }
+    .brand-butterfly-img {
+        height: 30px !important;
+    }
+    .grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 10px !important;
+        width: 100% !important;
+    }
+    .card {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+    .img-container {
+        height: 180px !important;
+    }
+    .instagram-brand-img { 
+        width: 35px; 
+        height: 35px; 
+        margin-left: 5px !important; 
+        transform: translateY(4px) !important;
+    }
+}
+    
+.sort-dropdown {
+    position: relative;
+}
+.sort-menu {
+    display: none;
+    position: fixed;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    overflow: hidden;
+    z-index: 999;
+    min-width: 180px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.sort-menu div {
+    padding: 12px 18px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--text-color);
+    transition: 0.2s;
+}
+.sort-menu div:hover {
+    background: var(--brand-color);
+    color: white;
+}
+.sort-menu.open {
+    display: block;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo-container">
+    <div class="main-brand-group" onclick="location.reload()">
+       <img src="instagramtiternik.png" 
+             alt="Titernik Logo"
+             class="title-logo-img">
+        <img src="titernik.png" 
+            alt="Butterfly" 
+            class="brand-butterfly-img">
+    </div>
+    <a href="https://instagram.com/titernik_accessories" target="_blank" class="instagram-brand-link">
+        <img src="instagram.jpg"
+          alt="Instagram" 
+            class="instagram-brand-img">          
+    </a>
+</div>
+
+<div class="nav-controls">
+<input type="text" id="searchInput" class="search-bar" placeholder="Որոնել..." oninput="searchProducts()">
+<button class="filter-btn all-btn" onclick="filterCategory(event,'all')">Բոլորը</button>
+<button class="filter-btn" onclick="filterCategory(event,'Մատանիներ')">Մատանիներ</button>
+<button class="filter-btn" onclick="filterCategory(event,'Վզնոցներ')">Վզնոցներ</button>
+<button class="filter-btn" onclick="filterCategory(event,'Ականջօղեր')">Ականջօղեր</button>
+<button class="filter-btn" onclick="filterCategory(event,'Թևնոցներ')">Թևնոցներ</button>
+<button class="filter-btn" onclick="filterCategory(event,'Ժամացույցներ')">Ժամացույցներ</button>
+<button class="filter-btn" onclick="filterCategory(event,'Տուփեր')">Տուփեր</button>
+<button class="wishlist-count-btn" onclick="showWishlist()">
+    <span class="heart" style="color: #ff4757 !important; -webkit-text-fill-color: #ff4757 !important; display: inline-block !important;">❤️</span> 
+    <span id="wishCount">0</span>
+</button>
+<button class="theme-toggle" id="themeBtn" onclick="toggleTheme()">🌙</button>
+</div>
+</header>
+
+<div class="container" id="catalog"></div>
+
+<section id="recent-viewed-section" style="display: none;">
+    <h2 class="category-title" style="padding-left: 5%;">Վերջերս դիտված</h2>
+    <div id="recentGrid" style="padding: 0 5% 20px 5%;"></div>
+</section>
+
+<div class="overlay" id="overlay" onclick="this.style.display='none'">
+    <span class="close-overlay">&times;</span>
+<img id="overlayImg" src="" alt="Preview">
+</div>
+
+<script>
+/* const rawData = [
+{ cat: "Մատանիներ", price: "5,500", img: "https://i.ibb.co/fGyzNKsF/Screenshot-2026-05-20-at-22-30-51.png" },
+{ cat: "Մատանիներ", price: "4,500", img: "https://i.ibb.co/YCH0bxf/Screenshot-2026-05-20-at-22-32-43.png" },
+{ cat: "Մատանիներ", price: "3,500", img: "https://i.ibb.co/ycNR6n15/Screenshot-2026-05-20-at-22-33-30.png" },
+{ cat: "Մատանիներ", price: "4,500", img: "https://i.ibb.co/0yJb0n2q/Screenshot-2026-05-20-at-22-33-44.png" },
+{ cat: "Մատանիներ", price: "6,500", img: "https://i.ibb.co/spwf9rpt/Screenshot-2026-05-20-at-22-35-07.png" },
+{ cat: "Մատանիներ", price: "4,500", img: "https://i.ibb.co/Nd1gRRDC/Screenshot-2026-05-20-at-22-37-15.png" },
+{ cat: "Մատանիներ", price: "4,500", img: "https://i.ibb.co/GfybXVnP/Screenshot-2026-05-20-at-22-37-30.png" },
+{ cat: "Մատանիներ", price: "2,500", img: "https://i.ibb.co/xK9QbYWt/Screenshot-2026-05-20-at-22-38-33.png" },
+{ cat: "Մատանիներ", price: "4,500", img: "https://i.ibb.co/gbFWRh39/Screenshot-2026-05-20-at-22-39-08.png" },
+{ cat: "Մատանիներ", price: "4,000", img: "https://i.ibb.co/GvhSRBJ9/Screenshot-2026-05-20-at-22-39-21.png" },
+{ cat: "Մատանիներ", price: "4,500", img: "https://i.ibb.co/xPMt4kL/Screenshot-2026-05-20-at-22-39-35.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/qM4QycGP/Screenshot-2026-05-20-at-22-29-57.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/21jBS1h6/Screenshot-2026-05-20-at-22-30-09.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/XfxnGyfF/Screenshot-2026-05-20-at-22-33-36.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/DPBn4gLz/Screenshot-2026-05-20-at-22-33-53.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/FLgmPV3H/Screenshot-2026-05-20-at-22-33-59.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/67VZgVYB/Screenshot-2026-05-20-at-22-34-21.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/b5kgxXg6/Screenshot-2026-05-20-at-22-34-30.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/hJJk0D77/Screenshot-2026-05-20-at-22-34-38.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/chXVPgMq/Screenshot-2026-05-20-at-22-34-44.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/6hNM1D1/Screenshot-2026-05-20-at-22-34-56.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/XfGL5Zx1/Screenshot-2026-05-20-at-22-35-19.png" },
+  { cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/spxxT21t/Screenshot-2026-05-20-at-22-35-35.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/Kzrr2nBJ/Screenshot-2026-05-20-at-22-35-50.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/pj8cbvjL/Screenshot-2026-05-20-at-22-36-12.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/RGDd6m1C/Screenshot-2026-05-20-at-22-36-22.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/Y4TNdrpY/Screenshot-2026-05-20-at-22-36-37.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/bjXHBt4m/Screenshot-2026-05-20-at-22-36-45.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/wFmB8cx9/Screenshot-2026-05-20-at-22-36-50.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/R46Sh6MB/Screenshot-2026-05-20-at-22-36-57.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/BVNr5ZWP/Screenshot-2026-05-20-at-22-37-08.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/DPwhxzwm/Screenshot-2026-05-20-at-22-37-23.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/WpFT2xqZ/Screenshot-2026-05-20-at-22-37-36.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/Psgd5Gx0/Screenshot-2026-05-20-at-22-38-06.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/p6w4FmGD/Screenshot-2026-05-20-at-22-38-13.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/YFbxJ3KV/Screenshot-2026-05-20-at-22-38-40.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/KpjfcW3s/Screenshot-2026-05-20-at-22-38-50.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/Q7hxkPcD/Screenshot-2026-05-20-at-22-39-16.png" },
+{ cat: "Վզնոցներ", price: "7,500", img: "https://i.ibb.co/6RrtJNT4/vznoc.png" },
+{ cat: "Ականջօղեր", price: "3,500", img: "https://i.ibb.co/BKPNXKLs/Screenshot-2026-05-20-at-22-29-25.png" },
+{ cat: "Ականջօղեր", price: "3,500", img: "https://i.ibb.co/JTWJF5s/Screenshot-2026-05-20-at-22-30-20.png" },
+{ cat: "Ականջօղեր", price: "3,500", img: "https://i.ibb.co/Zzgkhh0t/Screenshot-2026-05-20-at-22-33-17.png" },
+{ cat: "Ականջօղեր", price: "3,500", img: "https://i.ibb.co/TM2r1r7v/Screenshot-2026-05-20-at-22-35-28.png" },
+{ cat: "Ականջօղեր", price: "3,500", img: "https://i.ibb.co/pBpT4dvY/Screenshot-2026-05-20-at-22-36-32.png" },
+{ cat: "Ականջօղեր", price: "3,500", img: "https://i.ibb.co/TqPHFT87/Screenshot-2026-05-20-at-22-37-02.png" },
+{ cat: "Ականջօղեր", price: "3,500", img: "https://i.ibb.co/whC08kbd/Screenshot-2026-05-20-at-22-37-45.png" },
+{ cat: "Ականջօղեր", price: "3,500", img: "https://i.ibb.co/gLmf50zm/Screenshot-2026-05-20-at-22-38-19.png" },
+{ cat: "Ականջօղեր", price: "3,500", img: "https://i.ibb.co/Kp9Sy0P8/Screenshot-2026-05-20-at-22-38-57.png" },
+{ cat: "Թևնոցներ", price: "4,000", img: "https://i.ibb.co/99fCqG8c/Screenshot-2026-05-20-at-22-29-09.png" },
+{ cat: "Թևնոցներ", price: "4,000", img: "https://i.ibb.co/spSrJnrp/Screenshot-2026-05-20-at-22-32-52.png" },
+{ cat: "Թևնոցներ", price: "4,000", img: "https://i.ibb.co/pvw2fSr9/Screenshot-2026-05-20-at-22-33-09.png" },
+{ cat: "Թևնոցներ", price: "4,000", img: "https://i.ibb.co/VWgCXQMc/Screenshot-2026-05-20-at-22-36-05.png" },
+{ cat: "Թևնոցներ", price: "4,000", img: "https://i.ibb.co/Y4dW1xV0/Screenshot-2026-05-20-at-22-38-28.png" },
+{ cat: "Թևնոցներ", price: "4,000", img: "https://i.ibb.co/BHh3fQR0/Screenshot-2026-05-20-at-22-39-02.png" },
+{ cat: "Ժամացույցներ", price: "8,500", img: "https://i.ibb.co/0jr17NBC/Screenshot-2026-05-20-at-22-30-33.png" },
+{ cat: "Ժամացույցներ", price: "8,500", img: "https://i.ibb.co/FqnBN02T/Screenshot-2026-05-20-at-22-33-24.png" },
+{ cat: "Ժամացույցներ", price: "8,500", img: "https://i.ibb.co/hJ2rQNtJ/Screenshot-2026-05-20-at-22-34-13.png" },
+{ cat: "Ժամացույցներ", price: "8,500", img: "https://i.ibb.co/bjZwH5G9/Screenshot-2026-05-20-at-22-35-42.png" },
+{ cat: "Ժամացույցներ", price: "8,500", img: "https://i.ibb.co/hJv4hMDK/Screenshot-2026-05-20-at-22-35-57.png" },
+{ cat: "Ժամացույցներ", price: "8,500", img: "https://i.ibb.
+  co/BVWmgzpz/Screenshot-2026-05-20-at-22-37-53.png" },
+{ cat: "Ժամացույցներ", price: "8,500", img: "https://i.ibb.co/1JXJ5W22/Screenshot-2026-05-20-at-22-37-58.png" },
+{ cat: "Ժամացույցներ", price: "8,500", img: "https://i.ibb.co/73nmLYC/Screenshot-2026-05-20-at-22-39-41.png" },
+{ cat: "Տուփեր", price: "1,500", img: "https://i.ibb.co/BHcyYY23/Screenshot-2026-05-20-at-22-31-07.png" },
+{ cat: "Տուփեր", price: "1,500", img: "https://i.ibb.co/35pCg5Qs/Screenshot-2026-05-20-at-22-31-38.png" },
+{ cat: "Տուփեր", price: "1,500", img: "https://i.ibb.co/8gkLs8GS/Screenshot-2026-05-20-at-22-32-21.png" },
+{ cat: "Տուփեր", price: "1,500", img: "https://i.ibb.co/23BFfTQ2/Screenshot-2026-05-20-at-22-32-31.png" }
+]; 
+const products = rawData.map((p, index) => ({
+...p,
+    img: p.img + '?fm=webp',
+    id: p.cat.substring(0, 2).toUpperCase() + "-" + (100 + index)
+})); */
+
+let wishlist = JSON.parse(localStorage.getItem('titernik_wishlist')) || [];
+const SHEET_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTCTpZhXJtujrzF5wMiOSEzrTHOUf6ZByDOQmBeTV4PDvvNfqYZDIAhsR_j8DHhWBXZRTZkxMo9Ixty/pub?output=csv";
+let products = [];
+
+async function loadProductsFromSheet() {
+    try {
+        const response = await fetch(SHEET_URL);
+        const csvText = await response.text();
+        const rows = csvText.split('\n');
+        const headers = rows[0].split(',').map(h => h.trim());
+        const rawData = [];
+        for (let i = 1; i < rows.length; i++) {
+            if (!rows[i].trim()) continue;
+            const values = rows[i].split(',');
+            let obj = {};
+            headers.forEach((h, idx) => { obj[h] = values[idx] ? values[idx].trim() : ''; });
+            if (obj.cat && obj.price && obj.img) rawData.push(obj);
+        }
+        products = rawData.map((p, index) => ({
+            ...p,
+            price: p.price, // արդեն թիվ է, առանց ստորակետի
+            img: p.img,
+            id: p.cat.substring(0,2).toUpperCase() + "-" + (100 + index)
+        }));
+        wishlist = wishlist.filter(id => products.some(p => p.id === id));
+        localStorage.setItem('titernik_wishlist', JSON.stringify(wishlist));
+        renderProducts(products);
+        renderRecentViewed();
+        document.querySelector('.all-btn').classList.add('active');
+        updateWishCount();
+    } catch (error) {
+        document.getElementById('catalog').innerHTML = <div style="text-align:center; padding:100px;">⚠️ Չհաջողվեց բեռնել ապրանքները։ Ստուգեք ինտերնետ կապը կամ Google Sheets-ի հղումը։</div>;
+    }
+}
+function toggleTheme() {
+const body = document.documentElement;
+const btn = document.getElementById('themeBtn');
+if (body.getAttribute('data-theme') === 'dark') {
+body.removeAttribute('data-theme');
+btn.innerText = '🌙';
+localStorage.setItem('theme', 'light');
+} else {
+body.setAttribute('data-theme', 'dark');
+btn.innerText = '☀️';
+localStorage.setItem('theme', 'dark');
+}
+}
+
+if (localStorage.getItem('theme') === 'dark') {
+document.documentElement.setAttribute('data-theme', 'dark');
+document.getElementById('themeBtn').innerText = '☀️';
+}
+function toggleSortMenu(cat) {
+    const menu = document.getElementById(`sortMenu-${cat}`);
+    const btn = menu.previousElementSibling;
+    const rect = btn.getBoundingClientRect();
+    
+    menu.style.top = (rect.bottom + 8) + 'px';
+    menu.style.left = rect.left + 'px';
+    
+    menu.classList.toggle('open');
+    
+    document.addEventListener('click', function handler(e) {
+        if (!e.target.closest('.sort-dropdown')) {
+            menu.classList.remove('open');
+            document.removeEventListener('click', handler);
+        }
+    });
+}
+
+function sortCategory(cat, order) {
+    const grid = document.getElementById(`grid-${cat}`);
+    if (!grid) return;
+    let items = products.filter(p => p.cat === cat);
+    if (order !== 'default') {
+        items = [...items].sort((a, b) => {
+            const priceA = parseInt(a.price.replace(/,/g, ''));
+            const priceB = parseInt(b.price.replace(/,/g, ''));
+            return order === 'asc' ? priceA - priceB : priceB - priceA;
+        });
+    }
+    grid.innerHTML = '';
+  appendCards(items, grid);
+    document.querySelectorAll('.sort-menu').forEach(m => m.classList.remove('open'));
+}
+
+function renderProducts(data, isWishlist = false) {
+const catalog = document.getElementById('catalog');
+catalog.innerHTML = '';
+if(isWishlist) {
+        // Հանեցինք Flexbox-ը և կոճակն ու վերնագիրը դրեցինք առանձին տողերում
+        catalog.innerHTML = `
+            <button class="back-btn" onclick="renderProducts(products); resetFilters(); document.querySelector('.all-btn').classList.add('active');" style="display: block;">← Հետ դեպի կատալոգ</button>
+            <h2 class="category-title" style="display: block; border-bottom: none;">Իմ նախընտրածները</h2>
+            <div class="grid" id="wishGrid" style="margin-top:30px;"></div>`;
+        appendCards(data, document.getElementById('wishGrid'));
+    } else {
+        const categories = [...new Set(products.map(p => p.cat))];
+        categories.forEach(cat => {
+            const items = data.filter(p => p.cat === cat);
+            if(items.length > 0) {
+                const section = document.createElement('section');
+                // Հեռացված է border-bottom գիծը վերնագրից
+section.innerHTML = `
+    <div style="display:flex; align-items:center; gap:15px; margin: 40px 0 20px;">
+        <h2 class="category-title" style="margin:0;">${cat}</h2>
+        <div class="sort-dropdown">
+            <button class="filter-btn sort-btn" onclick="toggleSortMenu('${cat}')">⇅ ▾</button>
+            <div class="sort-menu" id="sortMenu-${cat}">
+                <div onclick="sortCategory('${cat}', 'asc')">↑ Էժանից թանկ</div>
+                <div onclick="sortCategory('${cat}', 'desc')">↓ Թանկից էժան</div>
+                <div onclick="sortCategory('${cat}', 'default')">↺ Սկզբնական</div>
+            </div>
+        </div>
+    </div>
+    <div class="grid" id="grid-${cat}"></div>`;                catalog.appendChild(section);
+                appendCards(items, section.querySelector('.grid'));
+            }
+        });
+    }
+    updateWishCount();
+}
+function appendCards(items, container) {
+    items.forEach(p => {
+        const isWished = wishlist.includes(p.id) ? 'active' : '';
+        // Ավելացնում ենք event-ը toggleWishlist-ի մեջ
+        container.innerHTML += `
+            <div class="card" id="card-${p.id}">
+                <button class="wish-icon ${isWished}" onclick="toggleWishlist(event, '${p.id}')">❤</button>
+                <button class="share-icon" onclick="shareProduct('${p.id}', '${p.cat}')">🔗</button>
+                <div class="img-container" onclick="openImage('${p.img}')">
+                    <img src="${p.img}" alt="${p.cat}" onload="this.classList.add('loaded')">
+                </div>
+                <div class="price">${p.price} ֏</div>
+                <span class="id-tag">ID: ${p.id}</span>
+                <a href="https://ig.me/m/titernik_accessories" target="_blank" class="order-btn" onclick="copyToClipboard('${p.id}')">Պատվիրել</a>
+            </div>
+        `;
+    });
+}
+function addToRecentlyViewed(id) {
+    let recent = JSON.parse(localStorage.getItem('titernik_recent')) || [];
+    recent = recent.filter(item => item !== id);
+    recent.unshift(id);
+    recent = recent.slice(0, 10);
+    localStorage.setItem('titernik_recent', JSON.stringify(recent));
+    renderRecentViewed();
+}
+
+function renderRecentViewed() {
+    const ids = JSON.parse(localStorage.getItem('titernik_recent')) || [];
+    const section = document.getElementById('recent-viewed-section');
+    const container = document.getElementById('recentGrid');
+    
+    if (ids.length > 0) {
+        section.style.display = 'block';
+        container.innerHTML = ids.map(id => {
+            const p = products.find(prod => prod.id === id);
+            return p ? `
+                <div class="card" style="position: relative;">
+                    <div class="remove-btn" onclick="removeFromRecent('${p.id}')">×</div>
+                    <div class="img-container" onclick="openImage('${p.img}')">
+                        <img src="${p.img}" class="loaded" alt="${p.cat}">
+                    </div>
+                    <div class="price">${p.price} ֏</div>
+                    <span class="id-tag">ID: ${p.id}</span>
+                </div>` : '';
+        }).join('');
+    } else {
+        section.style.display = 'none';
+    }
+}
+
+// Նոր ֆունկցիա ջնջելու համար
+function removeFromRecent(id) {
+    let recent = JSON.parse(localStorage.getItem('titernik_recent')) || [];
+    recent = recent.filter(item => item !== id);
+    localStorage.setItem('titernik_recent', JSON.stringify(recent));
+    renderRecentViewed();
+}
+function toggleWishlist(event,id) {
+if(wishlist.includes(id)) {
+    wishlist = wishlist.filter(item => item !== id);
+    const card = document.getElementById(`card-${id}`);
+    if(document.getElementById('wishGrid') && card) {
+        card.remove();
+        // Եթե wishlist-ը դատարկվեց
+        if (wishlist.length === 0) {
+            const catalog = document.getElementById('catalog');
+            catalog.innerHTML = `
+                <div style="
+                    text-align:center;
+                    padding:100px 20px;
+                    animation: fadeIn 0.5s ease; ">
+                    <div style="font-size:70px; margin-bottom:20px;">
+                        💔
+                    </div>
+                    <h2 style="
+                        color: var(--brand-color);
+                        margin-bottom:10px;
+                        font-family:'Playfair Display', serif;  ">
+                        Նախընտրածներ չունեք
+                    </h2>
+                    <p style="
+                        opacity:0.7;
+                        margin-bottom:30px;  ">
+                        Ավելացրեք սիրելի ապրանքները այստեղ ✨
+                    </p>
+                    <button
+                        onclick="
+                            renderProducts(products);
+                            resetFilters();
+                            document.querySelector('.all-btn').classList.add('active');
+                        "
+                        class="back-btn"
+                    >
+                        ← Վերադառնալ կատալոգ
+                    </button>
+                </div>
+            `;
+        }
+    }
+
+} else {
+    wishlist.push(id);
+    animateToWishlist(event);
+}
+
+localStorage.setItem('titernik_wishlist', JSON.stringify(wishlist));
+
+document.querySelectorAll(`#card-${id} .wish-icon`).forEach(icon => {
+    icon.classList.toggle('active');
+});
+
+updateWishCount();
+}
+function animateToWishlist(event) {
+    // 1. Ստանում ենք սկզբնակետը (սեղմված սրտիկը)
+    const btn = event.target;
+    const startRect = btn.getBoundingClientRect();
+    
+    // 2. Ստանում ենք վերջնակետը (Wishlist-ի վերևի կոճակը)
+    const wishlistBtn = document.querySelector('.wishlist-count-btn');
+    const endRect = wishlistBtn.getBoundingClientRect();
+    
+    // Ստեղծում ենք թռչող տարրը
+    const flyer = document.createElement('div');
+    flyer.innerText = '❤';
+    flyer.style.position = 'fixed';
+    flyer.style.fontSize = '24px';
+    flyer.style.color = '#ff4757';
+    flyer.style.top = startRect.top + 'px';
+    flyer.style.left = startRect.left + 'px';
+    flyer.style.transition = 'all 0.7s cubic-bezier(0.2, 0.8, 0.2, 1)';
+    flyer.style.zIndex = '9999';
+    document.body.appendChild(flyer);
+
+    // 3. Թռիչքը դեպի հենց այն տեղը, որտեղ կոճակն է
+    setTimeout(() => {
+        flyer.style.top = endRect.top + 'px';  // Հիմա կգնա կոճակի վերև
+        flyer.style.left = endRect.left + 'px'; // Հիմա կգնա կոճակի ձախ կողմ
+        flyer.style.fontSize = '10px';
+        flyer.style.opacity = '0';
+    }, 50);
+
+    setTimeout(() => flyer.remove(), 800);
+}
+function updateWishCount() {
+document.getElementById('wishCount').innerText = wishlist.length;
+}
+
+function showWishlist() {
+    resetFilters();
+    const wishlistBtn = document.querySelector('.wishlist-count-btn');
+    if (wishlistBtn) {
+        wishlistBtn.classList.add('active');
+    }
+    const filtered = products.filter(p => wishlist.includes(p.id));
+    // Եթե դատարկ է
+    if (filtered.length === 0) {
+        const catalog = document.getElementById('catalog');
+        catalog.innerHTML = `
+        <div style="
+                display:flex;
+                flex-direction:column;
+                justify-content:center;
+                align-items:center;
+                text-align:center;
+                padding:120px 20px;
+                animation: fadeIn 0.6s ease;
+            ">
+                <div style="
+                    font-size:75px;
+                    margin-bottom:20px;
+                    animation: floatHeart 2s ease-in-out infinite;
+                ">
+                    💔
+                </div>
+                <h2 style="
+                    color: var(--brand-color);
+                    font-size: 32px;
+                    margin-bottom:12px;
+                    font-family:'Playfair Display', serif;
+                    letter-spacing:1px;
+                ">
+                    Նախընտրածներ չկան
+                </h2>
+
+                <p style="
+                    color: var(--text-color);
+                    opacity:0.65;
+                    font-size:15px;
+                    margin-bottom:35px;
+                    max-width:320px;
+                    line-height:1.7;
+                ">
+                    Ձեր սիրելի աքսեսուարները կհայտնվեն այստեղ ✨
+                </p>
+
+                <button
+                    onclick="
+                        renderProducts(products);
+                        resetFilters();
+                        document.querySelector('.all-btn').classList.add('active');
+                    "
+                    class="back-btn"
+                >
+                    ← Վերադառնալ կատալոգ
+                </button>
+            </div>
+        `;
+
+        return;
+    }
+
+    renderProducts(filtered, true);
+}
+function filterCategory(event, category) {
+resetFilters();
+if(event && event.target.classList.contains('filter-btn')) {event.target.classList.add('active');}
+if(category === 'all'){ renderProducts(products);}
+else {renderProducts(products.filter(p => p.cat === category));}
+}
+function resetFilters() {
+    // Մաքրում է բոլոր ֆիլտրի կոճակները
+    document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+    
+    // Մաքրում է նաև սրտիկի կոճակը
+    const wishlistBtn = document.querySelector('.wishlist-count-btn');
+    if (wishlistBtn) wishlistBtn.classList.remove('active');
+}
+
+function searchProducts() {
+    const searchInput = document.getElementById('searchInput');
+    const catalog = document.getElementById('catalog'); // Քո կոդում ID-ն սա է
+    
+    if (!searchInput || !catalog) return;
+
+    const term = searchInput.value.trim().toLowerCase();
+
+    resetFilters();
+
+    // 1. Եթե դատարկ է, ցուցադրում ենք բոլորը
+    if (term === "") {
+        renderProducts(products);
+        document.querySelector('.all-btn').classList.add('active');
+        return;
+    }
+
+    // 2. Զտում ենք ապրանքները
+    const filteredProducts = products.filter(p => {
+        const idStr = p.id ? String(p.id).toLowerCase() : "";
+        const catStr = p.cat ? String(p.cat).toLowerCase() : "";
+        return idStr.includes(term) || catStr.includes(term);
+    });
+
+    // 3. Ստուգում ենք արդյունքը
+    if (filteredProducts.length === 0) {
+        // Մաքրում ենք կատալոգը և գրում տեքստը
+        catalog.innerHTML = `
+            <div style="grid-column: 1 / -1; text-align: center; padding: 100px 20px; width: 100%;">
+                <div style="font-size: 50px; margin-bottom: 20px;">🔍</div>
+                <h3 style="color: var(--text-color); font-family: 'Playfair Display', serif;">Արդյունք չի գտնվել</h3>
+                <p style="color: var(--text-color); opacity: 0.6;">"${term}"-ին համապատասխան ոչինչ չկա:</p>
+                <button onclick="document.getElementById('searchInput').value=''; renderProducts(products); resetFilters(); document.querySelector('.all-btn').classList.add('active');"
+                        style="margin-top: 30px; padding: 15px 30px; border: 1px solid var(--border-color); background: var(--brand-color); color: white; border-radius: 30px; cursor: pointer;">
+                    Տեսնել ամբողջը
+                </button>
+            </div>
+            `;
+    } else {
+        // 4. Կանչում ենք քո ֆունկցիան՝ փոխանցելով միայն զտվածները
+        renderProducts(filteredProducts);
+    }
+}
+function openImage(src) {
+    // 1. Նկարի ցուցադրում
+    document.getElementById('overlayImg').src = src;
+    document.getElementById('overlay').style.display = 'flex';
+
+    // 2. Ավելացում «Վերջերս դիտված» ցուցակում
+    const product = products.find(p => p.img === src);
+    if (product) {
+        addToRecentlyViewed(product.id);
+    }
+}
+function shareProduct(id, category) {
+    const shareUrl = window.location.origin + window.location.pathname + ?id=${id};
+    const fullMessage = Նայիր այս սիրուն ${category}-ը: Կոդ: ${id}\n\n${shareUrl};
+
+    if (navigator.share) {
+        // Ուղարկում ենք ՄԻԱՅՆ text դաշտը, որտեղ ամեն ինչ արդեն կպած է
+        navigator.share({
+            text: fullMessage
+        })
+        .catch(err => {
+            // Եթե սխալ տա, ուղղակի պատճենում ենք
+            copyFallback(fullMessage);
+        });
+    } else {
+        copyFallback(fullMessage);
+    }
+}
+
+// Օգնող ֆունկցիա պատճենելու համար
+function copyFallback(text) {
+    navigator.clipboard.writeText(text);
+    alert("Հղումը և կոդը պատճենվեց, կարող եք ուղարկել:");
+}
+// Սա աշխատում է, երբ էջը թարմացվում է
+window.addEventListener('DOMContentLoaded', () => {
+    const urlParams = new URLSearchParams(window.location.search);
+    const productId = urlParams.get('id');
+
+    if (productId) {
+        // 1. Գրում ենք ID-ն search-ի դաշտում
+        const searchInput = document.getElementById('searchInput');
+        if (searchInput) {
+            searchInput.value = productId;
+            // 2. Կանչում ենք քո search ֆունկցիան
+            searchProducts(); 
+        }
+    }
+});
+window.onscroll = function() {
+    const btn = document.getElementById("backToTop");
+    if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+        btn.style.display = "block";
+    } else {
+        btn.style.display = "none";
+    }
+};
+
+function scrollToTop() {
+    window.scrollTo({top: 0, behavior: 'smooth'});
+}
+/*renderProducts(products);
+renderRecentViewed();
+document.querySelector('.all-btn').classList.add('active'); */
+    // Ավելացրու այս հատվածը այստեղ
+    const themeBtn = document.querySelector('.theme-toggle');
+    if (themeBtn) {
+        const removeFocus = function() {
+            setTimeout(() => {
+                themeBtn.blur();
+            }, 100);
+        };
+
+        themeBtn.addEventListener('click', removeFocus);
+        themeBtn.addEventListener('touchend', removeFocus);
+    }
+    loadProductsFromSheet();
+</script>
+<button id="backToTop" onclick="scrollToTop()">↑</button>
+</body>
+</html>
